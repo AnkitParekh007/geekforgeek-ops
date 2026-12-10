@@ -1,15 +1,14 @@
 <h1 align="center">🚀 GeeksforGeeks Problem Solutions</h1>
 
 <p align="center">
-  A curated collection of my accepted <strong>GeeksforGeeks</strong> solutions, automatically synced to GitHub using the Chrome extension <strong>CodeHub Sync</strong>.
+  A curated collection of my accepted <strong>GeeksforGeeks</strong> solutions.
 </p>
 
 <p align="center">
-  <a href="https://www.geeksforgeeks.org/">
+  <a href="https://www.geeksforgeeks.org/profile/ankit77parekh">
     <img src="https://img.shields.io/badge/Platform-GeeksforGeeks-2F8D46?style=for-the-badge" alt="GFG" />
   </a>
   <img src="https://img.shields.io/badge/Language-C++-00599C?style=for-the-badge&logo=cplusplus" alt="Language" />
-  <img src="https://img.shields.io/badge/Automation-CodeHub%20Sync-success?style=for-the-badge" alt="Automation" />
 </p>
 
 <p align="center">
@@ -26,8 +25,6 @@
 ## 📖 About 
 
 This repository contains my accepted solutions to **GeeksforGeeks** coding problems.
-
-Every solution is **automatically committed** using the Chrome extension **CodeHub Sync**, making this repository a continuously updated archive of my Data Structures & Algorithms practice.
 
 ---
 
@@ -69,49 +66,21 @@ Each problem directory contains:
 
 ---
 
-## ⚙️ Automation Workflow
+## Publish an accepted solution
 
-```
-Solve Problem on GeeksforGeeks
-            │
-            ▼
-Accepted Submission
-            │
-            ▼
-CodeHub Sync Chrome Extension
-            │
-            ▼
-Extracts:
-• Problem Title
-• Description
-• Difficulty
-• Tags
-• Accepted Code
-            │
-            ▼
-Creates Folder Structure
-            │
-            ▼
-Commits & Pushes to GitHub
+After GeeksforGeeks accepts your solution, publish the local source file using the shared command.
+
+```sh
+publish-solution gfg adding-one ~/practice/adding-one.cpp --topic Arrays
 ```
 
-No manual uploads required.
-
----
-
-## 🛠️ Tech Stack
-
-- JavaScript
-- Chrome Extension APIs
-- GitHub REST API
-- GeeksforGeeks
-- Git
+Use the existing folder names and add `--dry-run` to preview the destination. [Installation and usage](https://github.com/AnkitParekh007/leetcode-ops#publish-an-accepted-solution).
 
 ---
 
 ## ✨ Features
 
-- ✅ Automatic GitHub synchronization
+- ✅ Publish through Git after acceptance
 - ✅ Organized topic-wise repository
 - ✅ Problem description included
 - ✅ Accepted solutions only
@@ -144,7 +113,5 @@ This repository helps me:
 <div align="center">
 
 ⭐ If you found this repository useful, consider giving it a star!
-
-Made with ❤️ using **CodeHub Sync** 
 
 </div>
