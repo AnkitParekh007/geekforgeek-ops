@@ -1,11 +1,11 @@
 <h1 align="center">🚀 GeeksforGeeks Problem Solutions</h1>
 
 <p align="center">
-  A curated collection of my accepted <strong>GeeksforGeeks</strong> solutions, automatically synced to GitHub using my custom-built Chrome extension <strong>CodeHub Sync</strong>.
+  A curated collection of my accepted <strong>GeeksforGeeks</strong> solutions, automatically synced to GitHub using the Chrome extension <strong>CodeHub Sync</strong>.
 </p>
 
 <p align="center">
-  <a href="https://www.geeksforgeeks.org/profile/kishanrajput23">
+  <a href="https://www.geeksforgeeks.org/">
     <img src="https://img.shields.io/badge/Platform-GeeksforGeeks-2F8D46?style=for-the-badge" alt="GFG" />
   </a>
   <img src="https://img.shields.io/badge/Language-C++-00599C?style=for-the-badge&logo=cplusplus" alt="Language" />
@@ -13,10 +13,10 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/github/repo-size/kishanrajput23/GFG-Problem-Solutions?style=flat-square" alt="Repo Size" />
-  <img src="https://img.shields.io/github/last-commit/kishanrajput23/GFG-Problem-Solutions?style=flat-square" alt="Last Commit" />
-  <img src="https://img.shields.io/github/stars/kishanrajput23/GFG-Problem-Solutions?style=flat-square" alt="Stars" />
-  <img src="https://visitor-badge.laobi.icu/badge?page_id=kishanrajput23.GFG-Problem-Solutions" alt="Visitors" />
+  <img src="https://img.shields.io/github/repo-size/AnkitParekh007/geekforgeek-ops?style=flat-square" alt="Repo Size" />
+  <img src="https://img.shields.io/github/last-commit/AnkitParekh007/geekforgeek-ops?style=flat-square" alt="Last Commit" />
+  <img src="https://img.shields.io/github/stars/AnkitParekh007/geekforgeek-ops?style=flat-square" alt="Stars" />
+  <img src="https://visitor-badge.laobi.icu/badge?page_id=AnkitParekh007.geekforgeek-ops" alt="Visitors" />
 </p>
 
 <img width="1536" height="1024" alt="GeeksForGeeks" src="https://github.com/user-attachments/assets/9d8646a2-8a0b-49ad-84ce-5e587a313350" />
@@ -27,7 +27,7 @@
 
 This repository contains my accepted solutions to **GeeksforGeeks** coding problems.
 
-Every solution is **automatically committed** using my Chrome extension **CodeHub Sync**, making this repository a continuously updated archive of my Data Structures & Algorithms practice.
+Every solution is **automatically committed** using the Chrome extension **CodeHub Sync**, making this repository a continuously updated archive of my Data Structures & Algorithms practice.
 
 ---
 
@@ -117,18 +117,6 @@ No manual uploads required.
 - ✅ Accepted solutions only
 - ✅ Clean folder hierarchy
 - ✅ Continuous updates
-
----
-
-## 🔗 Related Project
-
-This repository is powered by my Chrome extension:
-
-### **CodeHub Sync**
-
-Automatically syncs accepted coding solutions from platforms like GeeksforGeeks directly to GitHub.
-
-👉 **Repository:** https://github.com/kishanrajput23/CodeHub-Sync
 
 ---
 
