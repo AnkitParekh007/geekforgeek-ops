@@ -18,8 +18,6 @@
   <img src="https://visitor-badge.laobi.icu/badge?page_id=AnkitParekh007.geekforgeek-ops" alt="Visitors" />
 </p>
 
-<img width="1536" height="1024" alt="GeeksForGeeks" src="https://github.com/user-attachments/assets/9d8646a2-8a0b-49ad-84ce-5e587a313350" />
-
 ---
 
 ## 📖 About 
